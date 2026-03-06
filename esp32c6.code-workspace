@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "sensor_unit",
+			"path": "sensor_unit"
+		},
+		{
+			"name": "lcd_unit",
+			"path": "lcd_unit"
+		}
+	],
+	"settings": {}
+}

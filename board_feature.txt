@@ -1,0 +1,133 @@
+첫번째 감지센서 제품
+Seeed Studio 60GHz mmWave Sensor MR60BHA2, Breathing Heartbeat Detection Sensor,ESPhome, Home Assistant, Powered by XIAO ESP32C6
+
+Product sellpoints
+Customizable Interaction:Equipped with a WS2812 RGB LED for DIY customization of the indicator light.
+Seamless Integration with Home Assistant:Pre-flashed ESPHome firmware enables easy setup with Home Assistant for automated control.
+Mmwave Sensor Home Assistant|Mmwave Sensor|Advanced mmWave Sensing:Features 60GHz mmWave technology for precise breathing and heartbeat detection up to 1.5 meters.
+Extended Sensing Capabilities:Features a Grove connector for easy expansion with compatible Grove sensors and actuators.
+Ambient Light Sensing:Includes a BH1750 light sensor for accurate ambient light readings and responsive automation.
+
+This MR60BHA2 Sensor Kit leverages 60GHz mmWave technology, offering reliable breathing and heartbeat detection, as well as human presence detection. Featuring light level sensing, an RGB LED for customizable interaction, and support for extended sensors/actuators, it provides next-level sensing for more responsive automation. With the XIAO ESP32C6 as the brain, the kit comes with pre-flashed ESPHome firmware and wireless connectivity via Wi-Fi. Thanks to the pre-flashed ESPHome firmware, this kit offers no-code plug-and-play integration with Home Assistant, making it an ideal solution for healthcare monitoring, safety monitoring, elderly care, home automation, and more.
+
+
+
+Feature
+
+🌱Feature 1: Advanced mmWave Sensing for Breathing, Heartbeat and Human Presence Detection
+
+The MR60BHA2 60GHz mmWave Sensor Module excels in detecting breathing and heartbeat with pre-set algorithms, and also includes human static presence functionality.
+
+Human Static Presence: Measures effectively up to 6 meters.
+
+Breathing & Heartbeat Detection: Accurate for a single person at 1.5 meters with the device stationary.
+
+*The above parameters have been tested in the empty deployment environments.
+
+
+
+🌱Feature 2: Powered by ESP32 & ESPHome & No-Code Integration with Home Assistant
+
+The kit features a Seeed Studio XIAO ESP32C6 with pre-flashed ESPHome firmware, enabling seamless plug-and-play integration with Home Assistant. Configure the device in ESPHome, and no-code setup for Home Assistant in 1-2 minutes. Thanks to the integration, you can customize detection zones and access analytics to pinpoint target locations efficiently from Home Assistant.
+
+🌱Feature 3: Ambient Light Sensing for Responsive Automation
+
+The mmWave sensor module includes a BH1750 light sensor, offering precise ambient light detection from 1 to 65,535 lux, with adjustable measurements up to 100,000 lux. Supported by ESPHome and Arduino IDE, it allows you to collect ambient light readings as frequently as every second, enhancing your automation's responsiveness to environmental changes.
+
+
+
+🌱Feature 4: Customizable Interaction
+
+This 60GHz mmWave Sensor Module is equipped with a WS2812 RGB LED, allowing for DIY customization of the indicator light.
+
+🌱Feature 5: Extended Sensing or Automation with Grove
+
+We’ve added one additional Grove Connector to the mmWave Module for easy expansion with your own Grove sensors and actuators (e.g., PIR and Relay). Choose from over 300 compatible Grove Modules!
+
+🌱Feature 6: Open Source 3D Printed Enclosure
+
+To simplify deployment, we offer a 3D printed enclosure available for free download, providing a starting point to customize your casing design.
+
+🌱Feature 7: Open for Customization
+
+Want to tailor-make the kit to fit your unique applications?
+
+For more information about 3D point cloud data generation and interference zone configuration when customizing mmWave modules. Seeed provides one-stop R&D customization and manufacturing services for fast development from concept to production. Contact us at iot@seeed.cc to learn more.
+
+Specification
+
+General Parameters
+
+mmWave Firmware
+
+Breathing and Heartbeat Detection
+
+Detection Range
+
+Human Static Presence Detection: up to 6 Meters
+
+Breathing and Heartbeat Detection: 1.5 Meters
+
+MCU
+
+Seeed Studio XIAO ESP32C6
+
+LED
+
+WS2812 RGB LED
+
+Button
+
+Rest
+
+Light Sensor
+
+BH1750Range: 1 to 65,535 lux with adjustable measurements up to 100,000 lux
+
+Grove Connector
+
+1 GPIO Port
+
+● D0
+
+● D10
+
+Pin Header Spacing
+
+2.54mm
+
+Power Supply
+
+5V/1A
+
+Power consumption
+
+0.5w: Standby Mode
+
+0.8w: Activation Mode
+
+1.4w: Work with Grove Relay status
+
+Getting started with 60GHz mmWave Breathing and Heartbeat Detection Sensor Kit with XIAO ESP32C6 (MR60BHA2)
+https://wiki.seeedstudio.com/getting_started_with_mr60bha2_mmwave_kit/
+
+
+두번째 LCD 제품
+ESP32-C6-LCD-1.47
+
+Overview
+Introduction
+ESP32-C6-LCD-1.47 is a microcontroller development board that supports 2.4GHz Wi-Fi 6 and BLE 5. It integrates 4MB Flash and has onboard 1.47inch LCD screen, can smoothly run GUI programs such as LVGL. Combined with various peripheral interfaces, it is suitable for the quick development of the HMI and other ESP32-C6 applications.
+
+Features
+Equipped with a high-performance 32-bit RISC-V processor with clock speed up to 160 MHz, and a low-power 32-bit RISC-V processor with clock speed as low as 20MHz
+Supports 2.4 GHz Wi-Fi 6 (802.11 ax/b/g/n) and Bluetooth 5 (BLE), with onboard antenna
+Built-in 320KB ROM, 512KB HP SRAM, 16KB LP SRAM, and 4MB flash
+Onboard 1.47inch LCD display, 172×320 resolution, 262K color
+Adapting most GPIOs, integrates full-speed USB serial port
+Onboard TF card slot, supporting external TF card storage for pictures or files
+Supports accurate control such as flexible clock and multiple power modes to realize low power consumption in different scenarios
+Onboard RGB color light beads, paired with transparent acrylic interlayer for cool lighting effects
+
+ESP32-C6-LCD-1.47 User Guide
+https://spotpear.com/wiki/ESP32-C6-1.47-inch-LCD-Display-Screen-LVGL-SD-WIFI6-ST7789.html
